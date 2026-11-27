@@ -1,4 +1,4 @@
-# Estudos e Projetos de Programação — Python 
+# Estudos e Projetos de Programação - Python 
 Repositório com exercícios práticos, algoritmos e projetos desenvolvidos durante as aulas da graduação em **Análise e Desenvolvimento de Sistemas (UNINTER)** e estudos complementares.
 
 ## Conteúdos e habilidades praticadas
