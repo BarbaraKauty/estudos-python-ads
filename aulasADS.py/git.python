@@ -1,0 +1,44 @@
+# 💵 Simulador de Caixa Eletrônico (Contador de Cédulas)
+
+Este projeto é um algoritmo desenvolvido em **Python** durante as aulas práticas de Análise e Desenvolvimento de Sistemas. O objetivo é calcular a menor quantidade de cédulas de dinheiro necessárias para pagar ou sacar um determinado valor informado pelo usuário.
+
+---
+
+## 📌 Funcionalidades
+- Leitura de um valor inteiro em reais (`R$`).
+- Cálculo automático das cédulas necessárias nos valores de **R$ 100, 50, 20, 10, 5 e 1**.
+- Exibição limpa mostrando apenas as cédulas efetivamente utilizadas.
+
+---
+
+## 🧠 Aprendizados e Refatoração de Código
+
+Neste projeto, explorei duas abordagens distintas de resolução do problema em Python:
+
+1. **Abordagem Inicial (`while` + estruturas condicionais):**
+   - Utilizou um laço infinito para verificar faixa por faixa de valor.
+   - Demonstrou a lógica de decremento e tratamento de interrupções de loop com `break`.
+
+2. **Abordagem Refatorada (`for` + Listas + Operador Módulo `%`):**
+   - Código mais limpo, genérico e de fácil manutenção.
+   - Uso de listas (`arrays`) para gerenciar as notas disponíveis.
+   - Aplicação do operador de resto da divisão (`%`) para atualizar o valor restante em uma única linha.
+
+---
+
+## 🚀 Como Executar o Código
+
+### Pré-requisitos
+Ter o **Python 3.x** instalado na sua máquina.
+
+### Executando
+1. Faça o download ou copie o arquivo `simulador_caixa.py`.
+2. Abra o terminal ou prompt de comando na pasta do arquivo.
+3. Execute o comando:
+```bash
+python simulador_caixa.py
+```
+4. Digite um valor em reais para ver a quantidade de cédulas calculada.
+
+---
+*Projeto desenvolvido para fins acadêmicos na faculdade de ADS.*
